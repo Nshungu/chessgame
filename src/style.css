@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0f1220;
+  color: white;
+}
+
+/* Layout */
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 230px;
+  background: #0b0e1a;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  color: #3b82f6;
+  margin-bottom: 25px;
+}
+
+.sidebar button {
+  background: none;
+  border: none;
+  color: #aaa;
+  padding: 12px;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sidebar button:hover,
+.sidebar .active {
+  background: #1c2340;
+  color: white;
+}
+
+.bottom {
+  margin-top: auto;
+}
+
+.danger {
+  color: #ff4d4d;
+}
+
+/* Main Area */
+.game {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 25px;
+}
+
+.game h3 {
+  letter-spacing: 1px;
+}
+
+.game p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Board */
+.board {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(8, 70px);
+  grid-template-rows: repeat(8, 70px);
+  border: 6px solid #6b4226;
+  border-radius: 8px;
+  background: #6b4226;
+}
+
+.square {
+  width: 70px;
+  height: 70px;
+}
+
+.light {
+  background: #f0d9b5;
+}
+
+.dark {
+  background: #7a4a1f;
+}
+
+/* Status */
+.status {
+  margin-top: 20px;
+  width: 420px;
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+.timer {
+  background: blue;
+  padding: 6px 14px;
+  border-radius: 6px;
+  /* background-color: #3b82f6; */
+}
